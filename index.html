@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Betting Site</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Welcome</h1>
+
+<div id="register">
+<h2>Register</h2>
+<input id="ruser" placeholder="Username">
+<input id="rpass" placeholder="Password">
+<button onclick="register()">Register</button>
+</div>
+
+<div id="login">
+<h2>Login</h2>
+<input id="luser" placeholder="Username">
+<input id="lpass" placeholder="Password">
+<button onclick="login()">Login</button>
+</div>
+
+<div id="dashboard" style="display:none;">
+<h2>User Panel</h2>
+<p id="balance">Balance: 0</p>
+
+<button onclick="deposit()">Deposit</button>
+<button onclick="withdraw()">Withdraw</button>
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
